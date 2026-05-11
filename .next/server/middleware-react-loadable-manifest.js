@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"components\\\\modals\\\\InvestorModal.tsx -> canvas-confetti":{"id":9235,"files":["static/chunks/235.ec7c8dde809488be.js"]},"components\\\\modals\\\\StartupModal.tsx -> canvas-confetti":{"id":9235,"files":["static/chunks/235.ec7c8dde809488be.js"]}}';
